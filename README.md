@@ -1,10 +1,7 @@
 # RACE: A Relation-Aware Cooperative Evolutionary Algorithm for Constrained Multi-Objective Optimization
 
-Official MATLAB (PlatEMO) implementation, experiment scripts, and raw experimental results for the paper accepted for publication in *IEEE Transactions on Evolutionary Computation* (IEEE TEVC):
-
 > **Dewei Yang** (Student Member, IEEE) and **Qinwei Fan**,  
-> *"RACE: A Relation-Aware Cooperative Evolutionary Algorithm for Constrained Multi-Objective Optimization,"*  
-> *IEEE Transactions on Evolutionary Computation*, 2026 (Accepted, Paper ID: `TEVC-00746-2026`).
+> *IEEE Transactions on Evolutionary Computation*, 2026 .
 
 ---
 
@@ -110,25 +107,6 @@ python3 Experiments/plot_dynamics_fig_bw.py /path/to/default/Data/RACE Fig2.pdf
 
 ---
 
-## Default Parameters of RACE
-
-All parameters are kept identical across every benchmark and real-world problem (Table I of the paper):
-
-| Parameter | Default | Description |
-| :--- | :---: | :--- |
-| $\tau$ | `0.3` | Softmax temperature of behavior scheduling |
-| $\lambda$ | `0.5` | Historical utility weight |
-| $\eta$ | `0.3` | Utility update rate |
-| $\alpha, \beta$ | `0.5, 0.5` | Behavior demand weights |
-| $\gamma$ | `0.5` | Constraint activation weight |
-| $r_C$ | `0.5` | Critical constraint ratio ($L_c = \lceil r_C L \rceil$) |
-| $\xi$ | `0.5` | Boundary quantile threshold |
-| $\zeta$ | `0.3` | Relation update rate |
-| $\theta_o, \theta_c$ | `0.7, 0.7` | Quantiles for related-variable identification |
-| $F_{\min}, F_{\max}$ | `1.0, 1.0` | Lower and upper perturbation factors |
-| $CR_0$ | `0.5` | Initial mean crossover rate |
-
----
 
 ## Citation
 
