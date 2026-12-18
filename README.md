@@ -118,7 +118,6 @@ If you find this code or dataset useful in your research, please cite:
   title   = {{RACE}: A Relation-Aware Cooperative Evolutionary Algorithm for Constrained Multi-Objective Optimization},
   journal = {IEEE Transactions on Evolutionary Computation},
   year    = {2026},
-  note    = {Accepted for publication}
 }
 ```
 
